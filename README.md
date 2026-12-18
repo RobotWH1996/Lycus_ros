@@ -16,7 +16,7 @@
 
 ```bash
 source /opt/ros/humble/setup.zsh
-cd /home/ai/wh/Lycus_ros
+cd ~/Lycus_ros
 colcon build --symlink-install
 source install/setup.zsh
 ```
@@ -118,7 +118,7 @@ cuRobo 只从 `/joint_states` 刷新本体与夹爪状态。完整任务轨迹�
 
 ```bash
 source /opt/ros/humble/setup.bash
-source /home/ai/wh/Lycus_ros/install/setup.bash
+source ~/Lycus_ros/install/setup.bash
 ros2 launch lycus_moveit_config sdk_sim.launch.py
 ```
 
